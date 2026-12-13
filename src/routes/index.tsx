@@ -283,7 +283,7 @@ function PortfolioPage() {
             xBuuzz.CMD.
           </p>
           <Button asChild className="project-cta">
-            <a href="https://discord.gg/K8cPgFWHxP" rel="noreferrer" target="_blank">
+            <a href="https://discord.gg/ZHYhBBm2wF" rel="noreferrer" target="_blank">
               Liên hệ qua Discord <ArrowRight aria-hidden="true" />
             </a>
           </Button>
